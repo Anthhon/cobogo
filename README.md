@@ -1,4 +1,4 @@
-# Sopro (MVP)
+# Cobogó
 
 Simulador 2D de ventilação doméstica. HTML + JavaScript puro, sem build, sem servidor.
 
