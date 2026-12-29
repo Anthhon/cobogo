@@ -1,0 +1,9 @@
+{
+  "name": "cobogo",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "format": "npx prettier@3 --write js css tests"
+  }
+}
